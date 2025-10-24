@@ -1,1 +1,95 @@
-/* code here */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana;
+}
+
+:root {
+    --border-color: #7c7c7c;
+    --button-bg: linear-gradient(
+        var(--m-blue),
+        var(--h-blue)
+    );
+    --d-blue: #2563EB;
+    --m-blue: #6495ED;
+    --h-blue: #60A5FA;
+    --button-bg2:#ffffff;
+    --p-green: #10B981;
+    --d-green: #059669;
+    --h-green: #6EE7B7;
+}
+
+body {
+    background-color: var(--h-blue);
+}
+
+#icon-container {
+    display: flex;
+    align-items: center;
+    width: 30%;
+}
+
+#details {
+    width: 50%;
+    text-wrap: wrap;
+    
+}
+
+#mainContainer {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 30px 5fr;
+    row-gap: 20px;
+    padding: 10px;
+}
+
+#section-1 {
+    grid-column: 2/3;
+    display: flex;
+    gap: 10px;
+}
+
+#section-2 {
+    display: none;
+    padding: 10px;
+    grid-column: 2/3;
+    flex-direction: column;
+    background: linear-gradient(
+        var(--d-blue),
+        var(--h-blue)
+    );
+    border-radius: 12px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.5);
+}
+
+#container {
+    color: white;
+    font-size: 1.5rem;
+    padding: 15px 10px;
+    display: flex;
+    gap: 25%;
+    justify-content: space-evenly;
+}
+
+#location {
+    flex-grow: 1;
+    border-radius: 9rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    outline: none;
+}
+
+.btn {
+    background: var(--button-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 9rem;
+    min-width: 40px;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.5);
+}
+
+#toggleBtn {
+    border-color: var(--border-color);
+    padding: 8px;
+}

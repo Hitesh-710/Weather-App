@@ -3,9 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Baratie</title>
+    <title>Weather-App</title>
 </head>
 <body>
-    <!-- Code here -->
+    <div id="mainContainer">
+        <div id="section-1">
+            <input type="text" name="" id="location">
+            <button class="btn" id="submitBtn">Go</button>
+        </div>
+        <div id="section-2">
+            <div id="container">
+                <div id="icon-container">
+                    <img style="display: none;" alt="Weather icon" id="icon">
+                </div>
+                <div id="details">
+                    <div id="temp"></div>
+                    <div id="city"></div>
+                    <div id="humidity"></div>
+                    <div id="condition"></div>
+                </div>
+            </div>
+            <button class="btn" id="toggleBtn" style="display: none;">Switch to °C</button>
+        </div>
+    </div>
 </body>
 </html>
